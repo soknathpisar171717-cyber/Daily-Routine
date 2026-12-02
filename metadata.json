@@ -1,0 +1,6 @@
+{
+  "name": "ទម្លាប់ 1% · Interactive Fiction Studio",
+  "description": "A branching interactive fiction studio exploring the 1% Better Every Day journey with fast AI responses, live inventory and character relationship tracking, and illustrated scene cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
